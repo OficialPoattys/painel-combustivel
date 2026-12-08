@@ -1,142 +1,142 @@
 {
   "meta": {
-    "ultima_atualizacao": "2026-12-01T03:19:34.328026",
-    "semana_referencia": "30/10/2026"
+    "ultima_atualizacao": "2026-12-08T02:40:36.129158",
+    "semana_referencia": "30/11/2026"
   },
   "estados": {
     "BA": {
       "GASOLINA ADITIVADA": {
-        "preco_medio": 6.867,
-        "margem_estimada": 1.507,
+        "preco_medio": 6.789,
+        "margem_estimada": 1.429,
         "status": "alerta"
       },
       "DIESEL": {
-        "preco_medio": 7.598,
-        "margem_estimada": 2.668,
+        "preco_medio": 7.449,
+        "margem_estimada": 2.519,
         "status": "alerta"
       },
       "DIESEL S10": {
-        "preco_medio": 7.732,
-        "margem_estimada": 2.702,
+        "preco_medio": 7.551,
+        "margem_estimada": 2.521,
         "status": "alerta"
       }
     },
     "DF": {
       "GASOLINA ADITIVADA": {
-        "preco_medio": 6.609,
-        "margem_estimada": 1.399,
+        "preco_medio": 6.631,
+        "margem_estimada": 1.421,
         "status": "alerta"
       },
       "DIESEL": {
-        "preco_medio": 7.232,
-        "margem_estimada": 2.392,
+        "preco_medio": 7.203,
+        "margem_estimada": 2.363,
         "status": "alerta"
       },
       "DIESEL S10": {
-        "preco_medio": 7.395,
-        "margem_estimada": 2.455,
+        "preco_medio": 7.314,
+        "margem_estimada": 2.374,
         "status": "alerta"
       }
     },
     "GO": {
       "GASOLINA ADITIVADA": {
-        "preco_medio": 6.6,
-        "margem_estimada": 1.36,
-        "status": "alerta"
-      },
-      "DIESEL S10": {
-        "preco_medio": 7.242,
-        "margem_estimada": 2.292,
+        "preco_medio": 6.693,
+        "margem_estimada": 1.453,
         "status": "alerta"
       },
       "DIESEL": {
-        "preco_medio": 6.909,
-        "margem_estimada": 2.059,
+        "preco_medio": 6.847,
+        "margem_estimada": 1.997,
+        "status": "alerta"
+      },
+      "DIESEL S10": {
+        "preco_medio": 7.068,
+        "margem_estimada": 2.118,
         "status": "alerta"
       }
     },
     "MG": {
       "GASOLINA ADITIVADA": {
-        "preco_medio": 6.554,
-        "margem_estimada": 1.374,
+        "preco_medio": 6.578,
+        "margem_estimada": 1.398,
         "status": "alerta"
       },
       "DIESEL S10": {
-        "preco_medio": 7.122,
-        "margem_estimada": 2.192,
+        "preco_medio": 7.099,
+        "margem_estimada": 2.169,
         "status": "alerta"
       },
       "DIESEL": {
-        "preco_medio": 6.787,
-        "margem_estimada": 1.957,
+        "preco_medio": 6.785,
+        "margem_estimada": 1.955,
         "status": "alerta"
       }
     },
     "PR": {
       "GASOLINA ADITIVADA": {
-        "preco_medio": 6.666,
-        "margem_estimada": 1.366,
+        "preco_medio": 6.698,
+        "margem_estimada": 1.398,
         "status": "alerta"
       },
       "DIESEL": {
-        "preco_medio": 6.852,
-        "margem_estimada": 1.962,
+        "preco_medio": 6.846,
+        "margem_estimada": 1.956,
         "status": "alerta"
       },
       "DIESEL S10": {
-        "preco_medio": 7.373,
-        "margem_estimada": 2.383,
+        "preco_medio": 7.364,
+        "margem_estimada": 2.374,
         "status": "alerta"
       }
     },
     "RJ": {
       "GASOLINA ADITIVADA": {
-        "preco_medio": 6.819,
-        "margem_estimada": 1.419,
+        "preco_medio": 6.841,
+        "margem_estimada": 1.441,
         "status": "alerta"
       },
       "DIESEL S10": {
-        "preco_medio": 7.193,
-        "margem_estimada": 2.133,
+        "preco_medio": 7.195,
+        "margem_estimada": 2.135,
         "status": "alerta"
       },
       "DIESEL": {
-        "preco_medio": 7.051,
-        "margem_estimada": 2.091,
+        "preco_medio": 7.059,
+        "margem_estimada": 2.099,
         "status": "alerta"
       }
     },
     "RS": {
       "GASOLINA ADITIVADA": {
-        "preco_medio": 6.443,
-        "margem_estimada": 1.113,
+        "preco_medio": 6.432,
+        "margem_estimada": 1.102,
         "status": "normal"
       },
-      "DIESEL": {
-        "preco_medio": 7.024,
-        "margem_estimada": 2.114,
+      "DIESEL S10": {
+        "preco_medio": 7.127,
+        "margem_estimada": 2.117,
         "status": "alerta"
       },
-      "DIESEL S10": {
-        "preco_medio": 7.148,
-        "margem_estimada": 2.138,
+      "DIESEL": {
+        "preco_medio": 6.999,
+        "margem_estimada": 2.089,
         "status": "alerta"
       }
     },
     "SP": {
       "GASOLINA ADITIVADA": {
-        "preco_medio": 6.654,
-        "margem_estimada": 1.384,
+        "preco_medio": 6.676,
+        "margem_estimada": 1.406,
         "status": "alerta"
       },
       "DIESEL S10": {
-        "preco_medio": 7.321,
-        "margem_estimada": 2.351,
+        "preco_medio": 7.286,
+        "margem_estimada": 2.316,
         "status": "alerta"
       },
       "DIESEL": {
-        "preco_medio": 7.016,
-        "margem_estimada": 2.146,
+        "preco_medio": 7.005,
+        "margem_estimada": 2.135,
         "status": "alerta"
       }
     }
